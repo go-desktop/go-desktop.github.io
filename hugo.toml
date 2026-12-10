@@ -103,7 +103,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "One secret store over macOS Keychain, Windows Credential Manager and Linux Secret Service — no cgo, no CLI exec."
   [[params.families.orgs]]
     name = "go-macos"
-    repos = 33
+    repos = 34
     site = true
     docs = true
     role = "The macOS foundation, all of it CGO-free through purego: the shared Objective-C runtime bridge, real AppKit controls embedded in a Go-painted window, Keychain and Touch ID, notifications and menu-bar items, accessibility, global hotkeys, login items and launch agents, IOKit HID, DiskArbitration, hardware audio and video decode, ScreenCaptureKit capture, and virtual displays the desktop extends onto."
@@ -215,7 +215,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   blurb = "Turning a document into pages: fonts, breaking, shaping, TeX, PDF, and one rich-document model."
   [[params.families.orgs]]
     name = "go-tex"
-    repos = 5
+    repos = 6
     site = true
     docs = true
     role = "A TeX engine — mouth and gullet, math mode to SVG, a PDF-figure rasteriser, and a fetcher that gets a document the class files it asks for without redistributing any."
@@ -546,7 +546,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "Computational geometry ported from SciPy and Qhull: robust predicates after Shewchuk, Delaunay and Voronoi, convex hulls, k-d trees, every scipy.spatial.distance metric, and rotations with Slerp."
   [[params.families.orgs]]
     name = "go-blas"
-    repos = 1
+    repos = 2
     site = true
     docs = false
     role = "BLAS and LAPACK in pure Go, with the Fortran reference signatures and column-major storage across all four precisions: SIMD GEMM on six architectures, a stated error bound, and a netlib-exact option when bit parity is what is wanted."
@@ -989,7 +989,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   blurb = "Tools that act on the ecosystem rather than inside it: they read every repository, and the thing they protect is that a claim made about all of them is measured rather than remembered."
   [[params.families.orgs]]
     name = "go-fleettools"
-    repos = 11
+    repos = 12
     site = true
     docs = true
     role = "Sweeps across the whole map, each answering one question and refusing to answer it vaguely: which default branches are red, which modules declare a toolchain floor below the one a fix needs, which installed tools were built with an older compiler, which repositories decode an image or a ZIP entry with no ceiling, which landing page is the odd one out — plus the shared landing design itself, a mutation runner that proves a test can fail, and a checks-waiter that refuses to call an empty check list a pass."
