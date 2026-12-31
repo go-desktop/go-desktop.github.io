@@ -67,7 +67,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "GTK4 driven from pure Go over purego, CGO=0 — the Linux native-toolkit bridge for go-widgets, sibling of go-macos/objc."
   [[params.families.orgs]]
     name = "go-widgets"
-    repos = 26
+    repos = 28
     site = true
     docs = true
     role = "The widget toolkit and every surface it paints on: the painter seam, MVVM, a declarative skin engine, a terminal back-end, a native window on X11, Wayland, Cocoa and Win32, application lifecycle with a system tray, a real Android APK, and a desktop shell."
@@ -103,16 +103,16 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "One secret store over macOS Keychain, Windows Credential Manager and Linux Secret Service — no cgo, no CLI exec."
   [[params.families.orgs]]
     name = "go-macos"
-    repos = 34
+    repos = 39
     site = true
     docs = true
     role = "The macOS foundation, all of it CGO-free through purego: the shared Objective-C runtime bridge, real AppKit controls embedded in a Go-painted window, Keychain and Touch ID, notifications and menu-bar items, accessibility, global hotkeys, login items and launch agents, IOKit HID, DiskArbitration, hardware audio and video decode, ScreenCaptureKit capture, and virtual displays the desktop extends onto."
   [[params.families.orgs]]
     name = "go-mswin"
-    repos = 7
+    repos = 10
     site = true
     docs = true
-    role = "The Windows foundation: Win32 bindings and WinRT interop on combase — peer of go-macos/objc — plus DXGI Desktop Duplication and GDI screen capture built on them."
+    role = "The Windows foundation: Win32 bindings and WinRT interop on combase — peer of go-macos/objc — plus what is built on them: DXGI Desktop Duplication and GDI screen capture, Direct3D 11 compute, Windows Hello and security keys as authentication factors, session and power events, and Windows services. Beside them, a registry hive reader that can edit a value in place."
   [[params.families.orgs]]
     name = "wasmdesk"
     repos = 7
@@ -126,8 +126,14 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     docs = false
     role = "Linux's system interfaces in pure Go: hidraw and the authentication factors built on it — the Linux third of the platform layer, beside go-macos and go-mswin."
   [[params.families.orgs]]
+    name = "go-openbsd"
+    repos = 1
+    site = false
+    docs = false
+    role = "OpenBSD's kernel interfaces in pure Go, over ioctl and the route socket: network interfaces, addresses and routes."
+  [[params.families.orgs]]
     name = "go-authn"
-    repos = 29
+    repos = 31
     site = true
     docs = true
     role = "Who somebody is, and what proves it — a federation's worth of identity in pure Go with no cgo: one directory model over a database, a file or LDAP, and the LDAP server that publishes it; Kerberos both ways, issuing tickets from that directory and accepting them where gokrb5 will not build; SAML as a service provider in RENATER or eduGAIN, and an OIDC provider in front of such a federation; the relying-party and token-verification halves of OpenID Connect; SSH user certificates on the GÉANT/EuroHPC CA profile with revocation lists distributed signed and expiring, beside X.509 CRLs; ACME and on-disk sources for a daemon's own TLS certificate; and the factors a policy asks for — a security key over FIDO CTAP, TOTP, WireGuard keys — with the rule that decides whether enough of them answered."
@@ -251,7 +257,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "reStructuredText both ways: docutils' core in pure Go — the parser and the doctree the LaTeX and PDF path is built on — and an extractor that renders a Go package's own API documentation as reST to feed it."
   [[params.families.orgs]]
     name = "go-richdoc"
-    repos = 11
+    repos = 12
     site = true
     docs = true
     role = "One rich-document model, and everything that reads or writes it. Both directions for the markup people edit — Markdown, LaTeX, reStructuredText — and one direction for the formats people are handed: HTML and XHTML, EPUB 2 and 3, Kindle MOBI, FictionBook 2, RFC 5322 mail with its MIME parts, and CSV, JSON, XML or plain text. A format is added by writing one reader against that model, not by writing a converter to each of the others."
@@ -557,16 +563,16 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   blurb = "Making bytes smaller, sending only what changed, and surviving what is lost."
   [[params.families.orgs]]
     name = "go-compressions"
-    repos = 16
+    repos = 18
     site = true
     docs = true
     role = "The codecs and the halves of them that are missing elsewhere: LZFSE, LZ4 and DEFLATE wire-compatible with compress/flate both ways, a bzip2 encoder the standard library does not have, and readers for the formats it never grew — .Z, lzip, LZO1X — plus BLAKE3 and b3sum, and the CLIs that go with them. Correctness is judged against the thing itself: the official BLAKE3 vectors, compress/bzip2, and macOS's own libcompression asked what the bytes should be."
   [[params.families.orgs]]
     name = "go-deltasync"
-    repos = 6
+    repos = 7
     site = true
     docs = true
-    role = "Delta transfer: zsync2, rdiff, zchunk, vcdiff, bita — and the one content-defined chunker they all import."
+    role = "Delta transfer: zsync2, rdiff, zchunk, vcdiff, bita — and the one content-defined chunker they all import. Beside it, edit scripts for any sequence: Myers, patience and weighted alignment."
   [[params.families.orgs]]
     name = "go-erasure"
     repos = 2
@@ -580,10 +586,10 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   blurb = "From a block device to a mounted filesystem, without a C library anywhere."
   [[params.families.orgs]]
     name = "go-volumes"
-    repos = 9
+    repos = 10
     site = true
     docs = true
-    role = "The block layer — a device contract, NBD, pools, replicas, S3, an OCI image as a block device, GPT and MBR, and parse-hardening guards."
+    role = "The block layer — a device contract, NBD, pools, replicas, S3, an OCI image as a block device, GPT and MBR, the OpenBSD disklabel, and parse-hardening guards."
   [[params.families.orgs]]
     name = "go-filesystems"
     repos = 41
@@ -616,10 +622,10 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "Full-disk encryption: LUKS, APFS, and the plumbing that opens them."
   [[params.families.orgs]]
     name = "go-encryptions"
-    repos = 15
+    repos = 20
     site = true
     docs = true
-    role = "The modes underneath: CCM, XTS, ZFS crypto."
+    role = "The cryptography underneath: the CBC, CTR, CCM and XTS modes and ZFS's own encryption; the block ciphers the standard library does not have — Serpent, Twofish, Camellia, Kuznyechik; the Whirlpool and Streebog hashes; Argon2, a wipeable HMAC with PBKDF2, and crypt(3) password hashes; and CMS EnvelopedData."
   [[params.families.orgs]]
     name = "go-theca"
     repos = 2
@@ -651,10 +657,10 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "GRUB and systemd-boot tooling, composed on the storage, UEFI and TPM stacks rather than reimplementing them."
   [[params.families.orgs]]
     name = "cloud-boot"
-    repos = 11
+    repos = 14
     site = true
     docs = true
-    role = "Booting the machine: a TamaGo UEFI payload, a pure-UEFI loader that finds the distro kernel at runtime, a unified kernel image, an init, kernels, ISOs, a virtio-net driver, SEV-SNP attestation, and Windows boot-manager test infrastructure. Two of its repositories are neither bootloader nor kernel but the TinyGo runtime files without which GOARCH=riscv64 and GOARCH=loong64 cannot produce a baremetal UEFI binary at all — the prerequisite, kept where it is needed rather than waited on upstream."
+    role = "Booting the machine: a TamaGo UEFI payload, a pure-UEFI loader that finds the distro kernel at runtime, a unified kernel image, an init, kernels, ISOs, a virtio-net driver, SEV-SNP attestation, and Windows boot-manager test infrastructure. Then its first boot: a pure-Go guest agent meant to replace cloud-init, which supports OpenBSD today, the builder of an OpenBSD cloud image that contains it, and a bounded HCL2 evaluator. Two of its repositories are neither bootloader nor kernel but the TinyGo runtime files without which GOARCH=riscv64 and GOARCH=loong64 cannot produce a baremetal UEFI binary at all — the prerequisite, kept where it is needed rather than waited on upstream."
   [[params.families.orgs]]
     name = "nano-container-linux"
     repos = 7
@@ -680,10 +686,10 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   blurb = "Building every dependency from source, signing it, and saying where it came from."
   [[params.families.orgs]]
     name = "go-zpkg"
-    repos = 8
+    repos = 10
     site = true
     docs = true
-    role = "A pure-Go package manager: the installer, the bottle builder, the recipe builder, and the CI factory that publishes signed bottles. Formerly go-pkgx; the organisation was renamed and its repositories transferred, so `pkgx` became `zpkgx` and the store moved from ~/.pkgx to ~/.zpkg."
+    role = "A pure-Go package manager: the installer, the bottle builder, the recipe builder, the CI factory that publishes signed bottles, the signed source archives it builds from, and a reproducible trust root bootstrapped from a hex0 seed. Formerly go-pkgx; the organisation was renamed and its repositories transferred, so `pkgx` became `zpkgx` and the store moved from ~/.pkgx to ~/.zpkg."
   [[params.families.orgs]]
     name = "go-attest"
     repos = 2
@@ -757,10 +763,10 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "Active health probes — stateless TCP and HTTP checks folded into a rolling verdict."
   [[params.families.orgs]]
     name = "cloud-pool-managers"
-    repos = 3
+    repos = 4
     site = true
     docs = true
-    role = "VM pool management."
+    role = "VM pool management, and the GARM providers that run ephemeral CI runners on it: OpenStack instances, and macOS as Tart VMs over SSH."
   [[params.families.orgs]]
     name = "claimward"
     repos = 6
@@ -769,7 +775,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "A WireGuard VPN with OIDC: the server, the client, and desktop apps for macOS, Linux and Windows."
   [[params.families.orgs]]
     name = "go-wasmcontainers"
-    repos = 9
+    repos = 10
     site = true
     docs = true
     role = "A container engine for WASI workloads, speaking the Docker Engine API: the engine, a Containerfile builder, Compose, a terminal playground, a dashboard, a classroom relay, and GPU access through wasi-nn and wasi:webgpu."
