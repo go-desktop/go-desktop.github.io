@@ -663,10 +663,10 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     role = "Booting the machine: a TamaGo UEFI payload, a pure-UEFI loader that finds the distro kernel at runtime, a unified kernel image, an init, kernels, ISOs, a virtio-net driver, SEV-SNP attestation, and Windows boot-manager test infrastructure. Then its first boot: a pure-Go guest agent meant to replace cloud-init, which supports OpenBSD today, and a bounded HCL2 evaluator. Two of its repositories are neither bootloader nor kernel but the TinyGo runtime files without which GOARCH=riscv64 and GOARCH=loong64 cannot produce a baremetal UEFI binary at all — the prerequisite, kept where it is needed rather than waited on upstream."
   [[params.families.orgs]]
     name = "nano-container-linux"
-    repos = 7
+    repos = 4
     site = true
     docs = true
-    role = "A minimal container host — OCI initrd and PXE boot, a DNS daemon, an OpenPubKey agent."
+    role = "A minimal container host — OCI initrd and PXE boot, an OpenPubKey agent."
   [[params.families.orgs]]
     name = "go-redfish"
     repos = 1
@@ -755,6 +755,12 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
     site = true
     docs = true
     role = "A dependency-free DHCPv4 server library."
+  [[params.families.orgs]]
+    name = "go-net-dns"
+    repos = 4
+    site = false
+    docs = false
+    role = "DNS: a server configured in HCL, its command-line client and the library they share, and a library that validates and normalises host and service names per the RFCs."
   [[params.families.orgs]]
     name = "go-net-health"
     repos = 2
