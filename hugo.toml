@@ -758,8 +758,8 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   [[params.families.orgs]]
     name = "go-net-dns"
     repos = 4
-    site = false
-    docs = false
+    site = true
+    docs = true
     role = "DNS: a server configured in HCL, its command-line client and the library they share, and a library that validates and normalises host and service names per the RFCs."
   [[params.families.orgs]]
     name = "go-net-health"
